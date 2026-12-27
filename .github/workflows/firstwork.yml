@@ -1,0 +1,12 @@
+name: First workflow
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: macos-latest
+    steps:
+      -name: Hello Github Action
+       run: echo "Hello this is the first workfow pipeline creation"
+
+      -name: Bye Git Hub action
+       run: 'Bye git hub action"
+    
